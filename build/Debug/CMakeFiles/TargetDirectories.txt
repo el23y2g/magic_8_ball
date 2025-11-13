@@ -1,0 +1,6 @@
+C:/Users/YGodi/OneDrive/Documents/1 Internship/magic_8_ball/build/Debug/CMakeFiles/magic_8_ball.dir
+C:/Users/YGodi/OneDrive/Documents/1 Internship/magic_8_ball/build/Debug/CMakeFiles/edit_cache.dir
+C:/Users/YGodi/OneDrive/Documents/1 Internship/magic_8_ball/build/Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/YGodi/OneDrive/Documents/1 Internship/magic_8_ball/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir
+C:/Users/YGodi/OneDrive/Documents/1 Internship/magic_8_ball/build/Debug/cmake/stm32cubemx/CMakeFiles/edit_cache.dir
+C:/Users/YGodi/OneDrive/Documents/1 Internship/magic_8_ball/build/Debug/cmake/stm32cubemx/CMakeFiles/rebuild_cache.dir
